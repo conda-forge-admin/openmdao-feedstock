@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.45.2"
+  version: "3.46.0"
   python_check_max: "3.15"
   summary: OpenMDAO framework infrastructure
 
@@ -12,7 +12,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/openmdao/openmdao-${{ version }}.tar.gz
-  sha256: aa5d138be9adca8b86960d565de7a155da152e4c113bd0a2ea80dae1b36b2a1a
+  sha256: 1876564b307c1036712b56a0da1c58396e034893b8338d7336e7ca29cb6a4b46
 
 build:
   number: 0
